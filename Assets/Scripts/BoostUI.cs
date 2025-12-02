@@ -21,23 +21,15 @@ public class BoostUI : MonoBehaviour
         UpdateBoost();
     }
 
-    // -----------------------------
-    // SPEED
-    // -----------------------------
     void UpdateSpeed()
     {
         float speedKmh = carRb.velocity.magnitude * 3.6f;
         speedText.text = Mathf.RoundToInt(speedKmh).ToString() + " км/ч";
     }
 
-    // -----------------------------
-    // BOOST
-    // -----------------------------
     void UpdateBoost()
     {
-        //
         // 1) Полоса показывает длительность текущего буста
-        //
         if (boostBar != null)
         {
             if (car.boostActive)
@@ -50,9 +42,7 @@ public class BoostUI : MonoBehaviour
             }
         }
 
-        //
         // 2) Количество зарядов (если нужно)
-        //
         if (boostCountText != null)
         {
             boostCountText.text = "Кол-во ускорений: " + car.currentBoosts.ToString();

@@ -40,9 +40,6 @@ public class CameraFollow : MonoBehaviour
         UpdateFOV();
     }
 
-    // ---------------------------
-    //  CAMERA POSITION
-    // ---------------------------
     void FollowTarget()
     {
         Vector3 desiredPos = target.TransformPoint(offset);
@@ -53,12 +50,8 @@ public class CameraFollow : MonoBehaviour
         );
     }
 
-    // ---------------------------
-    //  CAMERA ROTATION
-    // ---------------------------
     void RotateToTarget()
     {
-        // направление вперёд машины
         Vector3 forwardDir = target.forward;
 
         // наклон камеры при повороте
@@ -74,9 +67,6 @@ public class CameraFollow : MonoBehaviour
         );
     }
 
-    // ---------------------------
-    //  FOV BOOST EFFECT
-    // ---------------------------
     void UpdateFOV()
     {
         if (car == null) return;
